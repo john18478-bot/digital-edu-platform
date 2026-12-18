@@ -3,22 +3,34 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><meta name="color-scheme" content="light">
-<title>數字教育平台｜校內教學資源</title>
+<title>神小數字教育平台｜校內教學資源</title>
 <style>
 :root{--ink:#281d31;--muted:#625568;--accent:#79268a;--accent-deep:#60206d;--paper:#fcf8f4;--blush:#f5d9ef;--line:#e4d6e5;font-family:system-ui,"Noto Sans TC","PingFang HK","Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--paper)}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column}.shell{width:min(1120px,100%);margin:auto;padding:0 clamp(20px,5vw,64px)}header .shell,footer .shell{display:flex;gap:20px;justify-content:space-between;align-items:center}header{padding:24px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-size:1rem;font-weight:800}.mark{width:36px;height:36px;display:grid;place-items:center;color:var(--accent);background:#f5e6f3;border-radius:10px}.mark svg{width:20px;height:20px}.edition{color:var(--muted);font-size:.81rem}main{flex:1;display:grid;align-items:center}.hero{padding-block:clamp(40px,8vw,108px);display:grid;grid-template-columns:1.12fr minmax(0,.88fr);gap:38px;align-items:center}.kicker{color:var(--accent-deep);font-size:.83rem;font-weight:800;letter-spacing:.13em;margin:0 0 13px}.kicker:before{content:"";display:inline-block;width:20px;height:2px;background:#a95ab0;vertical-align:middle;margin-right:9px}h1{font-size:clamp(2.05rem,5.85vw,4.65rem);letter-spacing:-.045em;line-height:1.12;margin:0 0 15px;text-wrap:balance}.intro{line-height:1.65;color:var(--muted);margin:0 0 26px;font-size:clamp(.95rem,2vw,1.08rem);max-width:32ch}.signin{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 17px;background:var(--accent-deep);color:white;border-radius:11px;min-height:48px;text-align:center;text-decoration:none;font-size:.97rem;font-weight:750;transition:background .16s ease,transform .16s ease}.signin[href]:hover{background:#4d1758;transform:translateY(-1px)}.signin[href]:active{transform:translateY(1px)}.signin[aria-disabled=true]{opacity:.55}.signin svg{width:18px;height:18px;flex:none}a:focus-visible{outline:3px solid #9c45ad;outline-offset:4px}.note{margin:12px 0 0;color:var(--muted);font-size:.82rem;line-height:1.6}.plate{min-width:0;background:var(--blush);border-radius:26px;border:1px solid #e6c7e1;padding:18px;aspect-ratio:1.13;display:grid;place-items:center}.plate svg{width:100%;height:auto;display:block;max-height:340px}footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-size:.8rem}
 @media(max-width:740px){.hero{grid-template-columns:minmax(0,1fr);gap:23px}.plate{aspect-ratio:2.1}.plate svg{max-height:180px}.edition{display:none}}
 @media(max-width:380px){.hero{padding-block:32px}.brand{font-size:.92rem}.signin{font-size:.91rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.account-help{margin:14px 0 0;max-width:34ch;color:var(--muted);font-size:.82rem;line-height:1.6}.account-switch{display:inline-flex;align-items:center;min-height:44px;color:var(--accent-deep);font-weight:750;text-underline-offset:3px}.account-help p{margin:0}
 </style>
 </head>
 <body>
-<header><div class="shell"><div class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M12 6c-3.5-2.8-7-3-10-2v14c4-1 7-.7 10 2 3-2.7 6-3 10-2V4c-3-1-6.5-.8-10 2v14"/></svg></span>數字教育平台</div><span class="edition">校本數字教育</span></div></header>
+<header><div class="shell"><div class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M12 6c-3.5-2.8-7-3-10-2v14c4-1 7-.7 10 2 3-2.7 6-3 10-2V4c-3-1-6.5-.8-10 2v14"/></svg></span>神小數字教育平台</div><span class="edition">校本數字教育</span></div></header>
 <main><div class="shell hero">
-<section aria-labelledby="title"><p class="kicker">校內教學資源</p><h1 id="title">數字教育平台</h1><p class="intro">找下一課用得上的教材，分享自己的教學點子。</p>
-<a class="signin" id="school-entry" target="_top" rel="noreferrer" referrerpolicy="no-referrer" aria-disabled="true" role="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H4v12h5m5-9 3 3-3 3m-6-3h9m2-7h2v14h-2"/></svg>使用學校 Google 帳戶登入</a>
-<p class="note" id="entry-note">只限學校帳戶使用。</p>
-<noscript><p class="note">請啟用 JavaScript 以開啟校內登入連結。</p></noscript>
+<section aria-labelledby="title"><p class="kicker">校內教學資源</p><h1 id="title">神小數字教育平台</h1><p class="intro">找下一課用得上的教材，分享自己的教學點子。</p>
+<? if (portalUrl) { ?>
+<a class="signin" id="school-entry" href="<?= portalUrl ?>" target="_top" rel="noreferrer" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H4v12h5m5-9 3 3-3 3m-6-3h9m2-7h2v14h-2"/></svg>使用學校 Google 帳戶登入</a>
+<? } else { ?>
+<span class="signin" id="school-entry" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H4v12h5m5-9 3 3-3 3m-6-3h9m2-7h2v14h-2"/></svg>使用學校 Google 帳戶登入</span>
+<? } ?>
+<? if (portalUrl) { ?>
+<p class="note" id="entry-note">只限學校帳戶使用。歡迎頁不收集帳戶資料。</p>
+<div class="account-help">
+<a class="account-switch" id="account-switch" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fmyaccount.google.com%2F" target="_blank" rel="noopener noreferrer" aria-describedby="account-switch-help">切換 Google 帳戶</a>
+<p id="account-switch-help">如使用了私人帳戶，請在新分頁選擇或新增學校帳戶，再回本頁按上方的登入按鈕。</p>
+</div>
+<? } else { ?>
+<p class="note" id="entry-note">登入連結尚未設定，請聯絡平台管理員。</p>
+<? } ?>
 </section>
 <div class="plate" aria-hidden="true">
 <svg viewBox="0 0 400 300" fill="none">
@@ -30,17 +42,6 @@
 </svg>
 </div>
 </div></main>
-<footer><div class="shell"><span>數字教育平台</span><span>內容僅供校內使用</span></div></footer>
-<script>
-// 只將下列值換成現有校內 Apps Script 的 /exec 網址。
-const SCHOOL_PORTAL_URL = 'https://script.google.com/a/macros/fagps.edu.hk/s/AKfycbx7YyLwat6JPKh3OZKDmI3yNktmlKP4u_lSD_oyOxyNJ5ktiN4yszji35WS6v_Bsran/exec?entry=welcome';
-const schoolLink=document.getElementById('school-entry');
-try{
- const url=new URL(SCHOOL_PORTAL_URL);
- if(url.protocol!=='https:'||url.hostname!=='script.google.com'||url.port||url.username||url.password||!/^\/((a\/macros\/[^/]+)|macros)\/s\/[A-Za-z0-9_-]+\/exec\/?$/.test(url.pathname))throw Error('Invalid school portal address');
- url.search='';url.hash='';url.searchParams.set('entry','welcome');
- schoolLink.href=url.href;schoolLink.removeAttribute('aria-disabled');
-}catch(_){document.getElementById('entry-note').textContent='登入連結尚未設定，請稍後再試。';}
-</script>
+<footer><div class="shell"><span>神小數字教育平台</span><span>內容僅供校內使用</span></div></footer>
 </body>
 </html>
